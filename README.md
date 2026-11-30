@@ -24,12 +24,20 @@ My contributions include [backend device recovery, image handling, and database/
 
 A notebook and Streamlit dashboard using NASA C-MAPSS simulation data for remaining useful life prediction and early-warning analysis. FD001 includes multiple health signals; the current FD002 dashboard uses RUL predictions only. See the project README for recorded results, setup, and limitations.
 
+## In progress
+
+[Cassava leaf classification](https://github.com/AryaKargar/cassava-leaf-classification): PyTorch data pipelines and a first ResNet18 transfer-learning baseline. The project is still in progress; its README distinguishes saved validation results from independently reproduced evaluation.
+
+## Supporting automation
+
+[AI news briefing](https://github.com/AryaKargar/ai-news-briefing): a small feed, briefing, and Telegram-relay workflow. Its implementation was primarily created with AI tools; I configured and used it rather than personally writing the implementation.
+
 ## Tools I use
 
 - **Backend:** Python, Django, Django REST Framework, REST APIs
 - **Full-stack:** Next.js, TypeScript, PostgreSQL
 - **Development:** Git, Docker, automated tests
-- **Applied ML:** scikit-learn, pandas, NumPy, Streamlit
+- **Applied ML:** PyTorch, scikit-learn, pandas, NumPy, Streamlit
 
 ## Contact
 
