@@ -2,6 +2,8 @@
 
 Backend and full-stack developer working with Python, Django, REST APIs, PostgreSQL, and Next.js. I also build applied machine-learning projects.
 
+I'm a Computer Science student at Shahid Beheshti University and have worked as an Advanced Programming teaching assistant. I'm interested in paid, project-based collaboration with small software teams.
+
 ## Selected public work
 
 ### [Kamelion](https://github.com/MmdHosain/kamelion) — team project
@@ -28,5 +30,9 @@ A notebook and Streamlit dashboard using NASA C-MAPSS simulation data for remain
 - **Full-stack:** Next.js, TypeScript, PostgreSQL
 - **Development:** Git, Docker, automated tests
 - **Applied ML:** scikit-learn, pandas, NumPy, Streamlit
+
+## Contact
+
+[aryakargar85@gmail.com](mailto:aryakargar85@gmail.com)
 
 Team repositories are credited to their owners. The links above identify specific contributions; they do not imply sole authorship of the applications.
