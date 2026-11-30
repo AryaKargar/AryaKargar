@@ -4,8 +4,6 @@
 
 I'm a Computer Science student at Shahid Beheshti University with experience as an Advanced Programming teaching assistant. I work on web applications, APIs, and machine-learning projects, with a growing focus on applied AI.
 
-I'm interested in project-based collaboration with small software teams.
-
 ## Selected projects
 
 | Project | My role | Overview |
